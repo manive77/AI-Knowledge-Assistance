@@ -14,23 +14,25 @@ Features:
 
 ## Architecture
 
-
+![Upload Contract](screenshots/architecture.jpg)
 
 
 ## Workflows
 
 ### Ingestion
 
+![Upload Ingestion](screenshots/Injestion.png)
 
+![Upload Data Chunking](screenshots/Data%20Chunking.png)
 
-
-
-
+![Upload Embeddings](screenshots/Embeddings.png)
 
 
 ### Retrieval
 
+![Upload Retrieval](screenshots/Retrieval.png)
 
+![Output](screenshots/Prompt%20-%20Output.png)
 
 
 
