@@ -16,6 +16,23 @@ Features:
 
 ![Upload Contract](screenshots/architecture.jpg)
 
+## Understanding the two Workflows: Document Ingestion & Query n Retrieval
+
+Before we dive into configuration, let's understand what this workflow does:
+
+Step 1: Document Ingestion
+
+Upload your contract document
+The system will automatically split it into smaller chunks
+Each chunk is converted into vector embeddings
+These embeddings are stored in Supabase vector database for later retrieval
+
+Step 2: Query & Retrieval (Q&A)
+
+Submit a query about your document in Chatbox
+The system searches the Supabase vector database for relevant chunks
+Retrieved chunks are sent to the LLM along with your query
+You receive an accurate response based on the document content
 
 ## Workflows
 
